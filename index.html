@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kotha &amp; Frame — Creative Social Media &amp; Film Agency (London · Dhaka)</title>
+  <meta
+    name="description"
+    content="Animated creative agency platform for videography, spoken-word poem films, 2D/3D motion design, editorial photography, and cultural event hosting across the UK and Bangladesh."
+  />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121318'/%3E%3Cpath d='M18 16h8v14l14-14h10L34 31l17 17H40L26 33v15h-8V16z' fill='%23F2A92C'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles/index.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skip-to-main">Skip to main content</a>
+
+  <div id="maintenance-banner" class="maintenance-banner" hidden role="status">
+    <span>Maintenance Mode is active — non-developer write operations are paused.</span>
+  </div>
+
+  <div id="app-root" class="app-root">
+    <header id="topbar" class="topbar" role="banner"></header>
+    <div id="workspace-shell" class="workspace-shell">
+      <aside id="staff-sidebar" class="staff-sidebar" aria-label="Workspace navigation" hidden></aside>
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+    </div>
+    <footer id="site-footer" class="site-footer"></footer>
+  </div>
+
+  <!-- Accessible Native Modal Dialog -->
+  <dialog id="app-modal" class="app-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <header class="modal-header">
+        <h2 id="modal-title" class="modal-title">Details</h2>
+        <button type="button" id="modal-close-btn" class="btn-icon" aria-label="Close dialog">&times;</button>
+      </header>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Notification Drawer Dialog -->
+  <dialog id="notif-modal" class="app-modal notif-dialog" aria-labelledby="notif-title">
+    <div class="modal-surface">
+      <header class="modal-header">
+        <h2 id="notif-title" class="modal-title">Notifications</h2>
+        <div class="row-gap-sm">
+          <button type="button" id="notif-mark-read-btn" class="btn btn-ghost btn-sm">Mark all read</button>
+          <button type="button" id="notif-close-btn" class="btn-icon" aria-label="Close notifications">&times;</button>
+        </div>
+      </header>
+      <div id="notif-body" class="modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Live region for toast feedback -->
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
